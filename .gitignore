@@ -1,0 +1,7 @@
+# Employer-provided assignment data / submission files
+*.xlsx
+*.xls
+*.csv
+
+# Local Excel lock files
+~$*
